@@ -2553,10 +2553,10 @@ MonoBehaviour:
   - {fileID: 832138449}
   - {fileID: 345902339}
   player: {fileID: 272407375}
-  detectionRange: 8
+  detectionRange: 12
   attackRange: 2
-  patrolSpeed: 1
-  chaseSpeed: 3
+  patrolSpeed: 2
+  chaseSpeed: 6
   attackCooldown: 1.5
 --- !u!114 &333129635
 MonoBehaviour:

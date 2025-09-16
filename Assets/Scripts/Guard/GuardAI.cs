@@ -7,8 +7,8 @@ public class GuardAI : MonoBehaviour
     public float detectionRange = 8f;
     public float attackRange = 2f;
 
-    public float patrolSpeed = 1f; // walking
-    public float chaseSpeed = 3f;  // running
+    public float patrolSpeed = 2f; // walking
+    public float chaseSpeed = 6f;  // running
 
     public float attackCooldown = 1.5f;
 
