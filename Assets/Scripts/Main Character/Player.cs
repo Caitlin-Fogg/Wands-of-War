@@ -34,6 +34,7 @@ public class Player : MonoBehaviour
         inputs.MoveAxisRight = Input.GetAxisRaw("Horizontal");
         inputs.CameraRotation = _playerCamera.transform.rotation;
         inputs.JumpPressed = Input.GetKeyDown(KeyCode.Space);
+        inputs.RunPressed = Input.GetKey(KeyCode.LeftShift);
 
         _characterController.SetInputs(ref inputs);
     }

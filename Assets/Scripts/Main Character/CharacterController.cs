@@ -7,6 +7,7 @@ public struct PlayerInputs
     public float MoveAxisRight;
     public Quaternion CameraRotation;
     public bool JumpPressed;
+    public bool RunPressed;
 }
 
 public class CharacterController : MonoBehaviour, ICharacterController
@@ -19,13 +20,21 @@ public class CharacterController : MonoBehaviour, ICharacterController
     private Vector3 _gravity = new Vector3(0f, -30f, 0f);
 
     [SerializeField]
-    private float maxStableMoveSpeed = 10f, _stableMovementSharpness = 15f, _orientationSharpness = 10f;
+    private float walkSpeed = 5f;
+
+    [SerializeField]
+    private float runSpeed = 10f;
+
+    //Fallback
+    [SerializeField]
+    private float _stableMovementSharpness = 15f, _orientationSharpness = 10f;
 
     [SerializeField]
     private float _jumpSpeed = 10f;
 
     private Vector3 _moveInputVector, _lookInputVector;
     private bool _jumpRequested;
+    private bool _runPressed;
 
     [Header("Animations")]
     [SerializeField]
@@ -54,7 +63,10 @@ public class CharacterController : MonoBehaviour, ICharacterController
         if (inputs.JumpPressed)
         {
             _jumpRequested = true;
+            _animator.SetTrigger("jump");
         }
+
+        _runPressed = inputs.RunPressed;
     }
 
     public void UpdateRotation(ref Quaternion currentQuaternion, float deltaTime)
@@ -87,7 +99,10 @@ public class CharacterController : MonoBehaviour, ICharacterController
             Vector3 inputRight = Vector3.Cross(_moveInputVector, _motor.CharacterUp);
             Vector3 reorientedInput = Vector3.Cross(effectiveGroundNormal, inputRight).normalized * _moveInputVector.magnitude;
 
-            Vector3 targetMovementVelocity = reorientedInput * maxStableMoveSpeed;
+            // Walk vs Run
+            float currentSpeed = _runPressed ? runSpeed : walkSpeed;
+
+            Vector3 targetMovementVelocity = reorientedInput * currentSpeed;
 
             currentVelocity = Vector3.Lerp(currentVelocity, targetMovementVelocity, 1f - Mathf.Exp(-_stableMovementSharpness * deltaTime));
         }

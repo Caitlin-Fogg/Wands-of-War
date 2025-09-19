@@ -402,6 +402,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 272407375}
     - target: {fileID: 6349527060436401221, guid: d13b16839fc97a742ac5c5a8f5628542, type: 3}
+      propertyPath: chaseSpeed
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 6349527060436401221, guid: d13b16839fc97a742ac5c5a8f5628542, type: 3}
       propertyPath: 'waypoints.Array.data[0]'
       value: 
       objectReference: {fileID: 832138449}
@@ -1897,7 +1901,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CharacterController
   _motor: {fileID: 272407377}
   _gravity: {x: 0, y: -30, z: 0}
-  maxStableMoveSpeed: 10
+  walkSpeed: 5
+  runSpeed: 10
   _stableMovementSharpness: 15
   _orientationSharpness: 10
   _jumpSpeed: 10
