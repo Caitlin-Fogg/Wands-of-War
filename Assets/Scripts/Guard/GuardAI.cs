@@ -1,7 +1,10 @@
+using System;
 using UnityEngine;
 
 public class GuardAI : MonoBehaviour
 {
+    public static event Action onPlayerDied;
+
     public Transform[] waypoints;
     public Transform player;
     public float detectionRange = 8f;
@@ -74,6 +77,7 @@ public class GuardAI : MonoBehaviour
                 {
                     _animator.SetTrigger("attack");  // matches Animator trigger
                     _lastAttackTime = Time.time;
+                    onPlayerDied.Invoke();
                 }
                 break;
         }
