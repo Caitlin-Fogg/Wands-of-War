@@ -85,7 +85,7 @@ public abstract class BaseGuardAI : MonoBehaviour
     {
         if (animator != null && agent.isOnNavMesh)
         {
-            float speedPercent = agent.velocity.magnitude / agent.speed;
+            float speedPercent = agent.velocity.magnitude;
             animator.SetFloat("speed", speedPercent);
         }
     }
