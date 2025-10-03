@@ -30379,13 +30379,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::OutsideGuardAI
   player: {fileID: 0}
-  detectionRange: 10
-  attackRange: 2
+  detectionRange: 12
+  attackRange: 1.5
   patrolSpeed: 2
-  chaseSpeed: 7
+  chaseSpeed: 8
   attackCooldown: 1.5
   roamRadius: 20
-  roamDelay: 7
+  roamDelay: 6
 --- !u!1 &9220503636726764930
 GameObject:
   m_ObjectHideFlags: 0

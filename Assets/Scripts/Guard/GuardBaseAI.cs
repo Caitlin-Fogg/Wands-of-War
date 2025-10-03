@@ -1,8 +1,10 @@
+using System;
 using UnityEngine;
 using UnityEngine.AI;
 
 public abstract class BaseGuardAI : MonoBehaviour
 {
+    public static event Action onPlayerDied;
     public enum GuardState { Patrolling, Chasing, Attacking }
     protected GuardState currentState = GuardState.Patrolling;
 
@@ -77,7 +79,7 @@ public abstract class BaseGuardAI : MonoBehaviour
         {
             animator.SetTrigger("attack");
             lastAttackTime = Time.time;
-            
+            onPlayerDied.Invoke();
         }
     }
 
