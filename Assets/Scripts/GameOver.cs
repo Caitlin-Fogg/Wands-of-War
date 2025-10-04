@@ -13,7 +13,7 @@ public class GameOver : MonoBehaviour
     
     void OnGameOver()
     {
-        SceneManager.LoadScene(4);
+        SceneManager.LoadScene(0);
     }
 }
 

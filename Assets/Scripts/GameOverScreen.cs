@@ -12,7 +12,7 @@ public class GameOverScreen : MonoBehaviour
     // Update is called once per frame
     public void Restart()
     {
-        SceneManager.LoadScene(1);
+        SceneManager.LoadScene(4);
     }
 
     public void Retry()
@@ -22,6 +22,6 @@ public class GameOverScreen : MonoBehaviour
 
     public void MainMenu()
     {
-        SceneManager.LoadScene(0);
+        SceneManager.LoadScene(1);
     }
 }
