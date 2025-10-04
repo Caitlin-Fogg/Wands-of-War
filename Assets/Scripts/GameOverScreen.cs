@@ -6,7 +6,7 @@ public class GameOverScreen : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+        MusicPlayer.Instance.PlayMainMenu();
     }
 
     // Update is called once per frame
