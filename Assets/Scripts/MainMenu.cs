@@ -6,6 +6,11 @@ using UnityEngine.SceneManagement;
 public class MainMenu : MonoBehaviour
 {
 
+    void Start()
+    {
+        MusicPlayer.Instance.PlayMainMenu();
+    }
+
     public void PlayGame()
     {
         Debug.Log("PlayGame clicked!");

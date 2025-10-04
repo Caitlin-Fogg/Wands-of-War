@@ -68,6 +68,7 @@ public abstract class BaseGuardAI : MonoBehaviour
         agent.isStopped = false;
         agent.speed = chaseSpeed;
         agent.SetDestination(player.position);
+        MusicPlayer.Instance.PlayGuardTrigger();
     }
 
     protected virtual void Attack()
@@ -77,6 +78,7 @@ public abstract class BaseGuardAI : MonoBehaviour
         agent.isStopped = true;
         if (Time.time - lastAttackTime >= attackCooldown)
         {
+            MusicPlayer.Instance.PlayGuardAttack();
             animator.SetTrigger("attack");
             lastAttackTime = Time.time;
             onPlayerDied.Invoke();

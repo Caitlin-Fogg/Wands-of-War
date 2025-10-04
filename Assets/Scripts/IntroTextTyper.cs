@@ -15,6 +15,7 @@ public class IntroTextTyper : MonoBehaviour
         introTextUI.text = "";
         continueButton.gameObject.SetActive(false);
         StartCoroutine(TypeLetters());
+        MusicPlayer.Instance.PlayMainMenu();
     }
 
     IEnumerator TypeLetters()
