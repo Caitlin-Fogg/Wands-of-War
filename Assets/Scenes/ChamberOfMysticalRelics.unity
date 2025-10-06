@@ -4076,9 +4076,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 141592387}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ff7916bcc517e9d4aa35592b3232bf38, type: 3}
+  m_Script: {fileID: 11500000, guid: 776d134ded3ca7146991d3dd0e410c3a, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::GameOver
+  m_EditorClassIdentifier: '::'
 --- !u!1001 &148222175
 PrefabInstance:
   m_ObjectHideFlags: 0
