@@ -1,0 +1,23 @@
+using UnityEngine;
+
+public class GameMemory : MonoBehaviour
+{
+    private static GameMemory instance;
+    public static GameMemory Instance => instance;
+
+    private bool wand = false;  //true if player has any wand
+    private bool eternalWand = false;   //only true if player has correct wand
+    void Awake()
+    {
+        if (instance == null)
+        {
+            instance = this;
+            DontDestroyOnLoad(gameObject);
+
+        }
+        else
+        {
+            Destroy(gameObject);
+        }
+    }
+}
