@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 4ff3fe16af82fe64ca180ed2d0313c1a
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 205438
+  packageName: The Portal Collection
+  packageVersion: 1.0
+  assetPath: Assets/Phoenix3D/Demo/HDRP_Settings/Settings/HDRenderPipelineAsset.asset
+  uploadId: 459654
