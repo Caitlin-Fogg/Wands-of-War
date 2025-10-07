@@ -11181,6 +11181,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 114018833367153498, guid: b79b83d11a775684889f7af98f7d3284, type: 3}
+      propertyPath: player
+      value: 
+      objectReference: {fileID: 272407375}
+    - target: {fileID: 114018833367153498, guid: b79b83d11a775684889f7af98f7d3284, type: 3}
+      propertyPath: openRange
+      value: 8
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -11521,6 +11529,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 96b285f6d9e13da4196d2910d0395571, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  player: {fileID: 272407375}
+  castle: {fileID: 1041734203}
 --- !u!1 &921704404
 GameObject:
   m_ObjectHideFlags: 0
@@ -14330,6 +14340,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 114852410683311192, guid: 4047ab01be7298e4e827f73bf31ba088, type: 3}
+      propertyPath: player
+      value: 
+      objectReference: {fileID: 272407375}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

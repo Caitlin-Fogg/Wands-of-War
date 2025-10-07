@@ -293,6 +293,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   anim: {fileID: 0}
+  player: {fileID: 0}
+  openRange: 8
 --- !u!65 &65164085899566286
 BoxCollider:
   m_ObjectHideFlags: 0
