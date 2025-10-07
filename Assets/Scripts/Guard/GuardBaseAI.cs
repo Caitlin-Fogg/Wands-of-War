@@ -78,11 +78,22 @@ public abstract class BaseGuardAI : MonoBehaviour
         agent.isStopped = true;
         if (Time.time - lastAttackTime >= attackCooldown)
         {
-            //MusicPlayer.Instance.PlayGuardAttack();
             animator.SetTrigger("attack");
             lastAttackTime = Time.time;
-            onPlayerDied.Invoke();
+            StartCoroutine(LoadPlayerDied());
+            
         }
+    }
+
+    private System.Collections.IEnumerator LoadPlayerDied()
+    {
+        //delay for sound to match animation
+        yield return new WaitForSeconds(1.0f);
+        MusicPlayer.Instance.PlayGuardAttack();
+        
+        //delay until animation is complete
+        yield return new WaitForSeconds(0.5f);
+        onPlayerDied?.Invoke();
     }
 
     protected void UpdateAnimations()
