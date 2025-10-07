@@ -78,7 +78,7 @@ public abstract class BaseGuardAI : MonoBehaviour
         agent.isStopped = true;
         if (Time.time - lastAttackTime >= attackCooldown)
         {
-            MusicPlayer.Instance.PlayGuardAttack();
+            //MusicPlayer.Instance.PlayGuardAttack();
             animator.SetTrigger("attack");
             lastAttackTime = Time.time;
             onPlayerDied.Invoke();
