@@ -20,4 +20,24 @@ public class GameMemory : MonoBehaviour
             Destroy(gameObject);
         }
     }
+
+    public bool getWand()
+    {
+        return wand;
+    }
+
+    public void setWand(bool w)
+    {
+        wand = w;
+    }
+
+    public bool getEernalWand()
+    {
+        return eternalWand;
+    }
+
+    public void setEternalWand(bool w)
+    {
+        eternalWand = w;
+    }
 }
