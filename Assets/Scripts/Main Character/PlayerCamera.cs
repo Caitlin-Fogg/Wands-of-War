@@ -2,6 +2,9 @@ using UnityEngine;
 
 public class PlayerCamera : MonoBehaviour
 {
+    [SerializeField] 
+    private LayerMask wallLayerMask; // assign only walls in Inspector
+
     [SerializeField]
     private float _defaultDistance = 0f,
         _minDistance = 3f,
@@ -10,8 +13,8 @@ public class PlayerCamera : MonoBehaviour
         _rotationSpeed = 10f,
         _rotationSharpness = 10000f,
         _followSharpness = 10000f,
-        _minVerticalAngle = -90f,
-        _maxVerticalAngle = 90f,
+        _minVerticalAngle = -45f,
+        _maxVerticalAngle = 45f,
         _defaultVerticalAngle = 20f;
 
     private Transform _followTransform;
@@ -62,11 +65,20 @@ public class PlayerCamera : MonoBehaviour
         _targetDistance = Mathf.Clamp(_targetDistance, _minDistance, _maxDistance);
 
         _currentFollowPosition = Vector3.Lerp(_currentFollowPosition, _followTransform.position, 1f - Mathf.Exp(-_followSharpness * deltaTime));
-        Vector3 targetPosition = _currentFollowPosition - ((targetRotation * Vector3.forward) * _currentDistance);
+
+        Vector3 desiredPosition = _currentFollowPosition - ((targetRotation * Vector3.forward) * _currentDistance);
+
+        // Only check collisions with walls
+        RaycastHit hit;
+        if (Physics.Linecast(_currentFollowPosition, desiredPosition, out hit, wallLayerMask))
+        {
+            desiredPosition = hit.point + hit.normal * 0.2f; // small offset so camera doesn't clip
+        }
 
         _currentDistance = Mathf.Lerp(_currentDistance, _targetDistance, 1 - Mathf.Exp(-_distanceMovementSharpness * deltaTime));
-        transform.position = targetPosition;
+        transform.position = desiredPosition;
     }
+
 
     public void UpdateWithInput(float deltaTime, float zoomInput, Vector3 rotationInput)
     {
@@ -79,3 +91,4 @@ public class PlayerCamera : MonoBehaviour
 
 
 }
+
