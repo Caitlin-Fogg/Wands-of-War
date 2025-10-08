@@ -1020,11 +1020,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -6532214912368301294, guid: d13b16839fc97a742ac5c5a8f5628542, type: 3}
       propertyPath: m_Radius
-      value: 1
+      value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: -6532214912368301294, guid: d13b16839fc97a742ac5c5a8f5628542, type: 3}
       propertyPath: m_IsTrigger
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -6321402335105840429, guid: d13b16839fc97a742ac5c5a8f5628542, type: 3}
       propertyPath: player
@@ -4139,7 +4139,7 @@ MonoBehaviour:
   detectionRange: 8
   attackRange: 2
   patrolSpeed: 2
-  chaseSpeed: 5
+  chaseSpeed: 6
   attackCooldown: 1.5
   suspicionBar: {fileID: 1727916893}
 --- !u!4 &528772637 stripped
@@ -6285,11 +6285,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -6532214912368301294, guid: d13b16839fc97a742ac5c5a8f5628542, type: 3}
       propertyPath: m_Radius
-      value: 1
+      value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: -6532214912368301294, guid: d13b16839fc97a742ac5c5a8f5628542, type: 3}
       propertyPath: m_IsTrigger
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -6321402335105840429, guid: d13b16839fc97a742ac5c5a8f5628542, type: 3}
       propertyPath: player
@@ -6608,7 +6608,7 @@ MonoBehaviour:
   detectionRange: 8
   attackRange: 2
   patrolSpeed: 2
-  chaseSpeed: 5
+  chaseSpeed: 6
   attackCooldown: 1.5
   suspicionBar: {fileID: 1727916893}
 --- !u!4 &787571716 stripped
@@ -8371,6 +8371,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 312c5cff513ecb04895191bbce97e4b4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerCamera
+  wallLayerMask:
+    serializedVersion: 2
+    m_Bits: 8
   _defaultDistance: 3
   _minDistance: 3
   _maxDistance: 10
@@ -8378,9 +8381,9 @@ MonoBehaviour:
   _rotationSpeed: 10
   _rotationSharpness: 10000
   _followSharpness: 10000
-  _minVerticalAngle: -90
-  _maxVerticalAngle: 90
-  _defaultVerticalAngle: 20
+  _minVerticalAngle: -45
+  _maxVerticalAngle: 45
+  _defaultVerticalAngle: 0
 --- !u!1001 &979026589
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -10147,7 +10150,7 @@ GameObject:
   - component: {fileID: 1137517566}
   - component: {fileID: 1137517565}
   - component: {fileID: 1137517564}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Cube
   m_TagString: Untagged
   m_Icon: {fileID: 0}

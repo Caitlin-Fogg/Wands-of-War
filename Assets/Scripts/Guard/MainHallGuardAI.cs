@@ -77,6 +77,10 @@ public class MainHallGuardAI : BaseGuardAI
                 break;
             case GuardState.Attacking:
                 Attack();
+                if (Vector3.Distance(transform.position, player.position) > attackRange)
+                {
+                    currentState = GuardState.Chasing;
+                }
                 break;
         }
 
