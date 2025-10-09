@@ -10534,7 +10534,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4438656222355180, guid: 4047ab01be7298e4e827f73bf31ba088, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -1274.2925
+      value: -1274.292
       objectReference: {fileID: 0}
     - target: {fileID: 4438656222355180, guid: 4047ab01be7298e4e827f73bf31ba088, type: 3}
       propertyPath: m_LocalPosition.y
@@ -10576,11 +10576,23 @@ PrefabInstance:
       propertyPath: player
       value: 
       objectReference: {fileID: 2132344851}
+    - target: {fileID: 114852410683311192, guid: 4047ab01be7298e4e827f73bf31ba088, type: 3}
+      propertyPath: navObstacle
+      value: 
+      objectReference: {fileID: 1826093513}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 1870342349812024, guid: 4047ab01be7298e4e827f73bf31ba088, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1826093513}
   m_SourcePrefab: {fileID: 100100000, guid: 4047ab01be7298e4e827f73bf31ba088, type: 3}
+--- !u!1 &315281377 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1870342349812024, guid: 4047ab01be7298e4e827f73bf31ba088, type: 3}
+  m_PrefabInstance: {fileID: 315281376}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &319587926
 GameObject:
   m_ObjectHideFlags: 0
@@ -56288,12 +56300,28 @@ MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 114852410683311192, guid: 4047ab01be7298e4e827f73bf31ba088, type: 3}
   m_PrefabInstance: {fileID: 315281376}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
+  m_GameObject: {fileID: 315281377}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 3c572774c6a023847b60b7698271e6ff, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!208 &1826093513
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 315281377}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.25, y: 1.5, z: 1.5}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1826894254
 GameObject:
   m_ObjectHideFlags: 0
