@@ -11,6 +11,7 @@ public class PlayCreditsAfterVideo : MonoBehaviour
     {
          
         videoPlayer.loopPointReached += OnVideoEnd;
+        MusicPlayer.Instance.PlayWinCutScene();
     }
 
     void OnVideoEnd(VideoPlayer vp)

@@ -7,6 +7,8 @@ public class GameMemory : MonoBehaviour
 
     private bool wand = false;  //true if player has any wand
     private bool eternalWand = false;   //only true if player has correct wand
+    private int prevScene;
+
     void Awake()
     {
         if (instance == null)
@@ -31,7 +33,7 @@ public class GameMemory : MonoBehaviour
         wand = w;
     }
 
-    public bool getEernalWand()
+    public bool getEternalWand()
     {
         return eternalWand;
     }
@@ -39,5 +41,15 @@ public class GameMemory : MonoBehaviour
     public void setEternalWand(bool w)
     {
         eternalWand = w;
+    }
+
+    public void setScene(int scene)
+    {
+        prevScene = scene;
+    }
+
+    public int getScene()
+    {
+        return prevScene;
     }
 }

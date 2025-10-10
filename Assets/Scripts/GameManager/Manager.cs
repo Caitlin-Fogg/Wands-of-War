@@ -8,6 +8,7 @@ public abstract class Manager : MonoBehaviour
     protected virtual void Start()
     {
         BaseGuardAI.onPlayerDied += OnGameOver;
+        GameMemory.Instance.setScene(SceneManager.GetActiveScene().buildIndex);
     }
 
     // Update is called once per frame
@@ -19,4 +20,5 @@ public abstract class Manager : MonoBehaviour
 
         SceneManager.LoadScene(0);
     }
+
 }

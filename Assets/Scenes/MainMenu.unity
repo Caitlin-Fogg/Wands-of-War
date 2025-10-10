@@ -153,7 +153,7 @@ MonoBehaviour:
   guardTriggerSource: {fileID: 0}
   mainMenu: {fileID: 8300000, guid: f6ecbf7c3c6cbf04eb5897ac0af447d2, type: 3}
   forest: {fileID: 8300000, guid: 4d6dc33f8449b5f44863c068847a118d, type: 3}
-  mainHall: {fileID: 0}
+  mainHall: {fileID: 8300000, guid: a9c3d16a5e359da46b67a4fd9eb04988, type: 3}
   hallway: {fileID: 8300000, guid: 026809df9db18ee47ae52f3b867aa0c4, type: 3}
   escape: {fileID: 8300000, guid: 4c2f0f46cab7246adae968413844f347, type: 3}
   WinCutScene: {fileID: 8300000, guid: 92170c05b509adb49bc2cb76954ee127, type: 3}
