@@ -14,6 +14,7 @@ public class MusicPlayer : MonoBehaviour
     public AudioClip mainHall;
     public AudioClip hallway;
     public AudioClip escape;
+    public AudioClip WinCutScene;
 
     public AudioClip guardTrigger;
     public AudioClip guardAttack;
@@ -81,6 +82,12 @@ public class MusicPlayer : MonoBehaviour
     public void PlayEscape()
     {
         musicSource.clip = escape;
+        musicSource.Play();
+    }
+
+    public void PlayWinCutScene()
+    {
+        musicSource.clip = WinCutScene;
         musicSource.Play();
     }
 

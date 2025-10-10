@@ -156,6 +156,7 @@ MonoBehaviour:
   mainHall: {fileID: 0}
   hallway: {fileID: 8300000, guid: 026809df9db18ee47ae52f3b867aa0c4, type: 3}
   escape: {fileID: 8300000, guid: 4c2f0f46cab7246adae968413844f347, type: 3}
+  WinCutScene: {fileID: 8300000, guid: 92170c05b509adb49bc2cb76954ee127, type: 3}
   guardTrigger: {fileID: 8300000, guid: c55fb47f6865f480c989e8407de1d19c, type: 3}
   guardAttack: {fileID: 8300000, guid: 1fa3ff5b08df4864c8d26bab9f88a658, type: 3}
 --- !u!4 &303060649

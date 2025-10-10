@@ -21,10 +21,25 @@ EditorBuildSettings:
     path: Assets/Scenes/Grounds.unity
     guid: 2877c7daef779ea4e93126c0e76f2c0b
   - enabled: 1
+    path: Assets/Scenes/Level2Instructions.unity
+    guid: 8c3dd7cddc1148a4891116f53c8b3b93
+  - enabled: 1
     path: Assets/Scenes/MainHall.unity
     guid: f6b3eb5687672fe4d91191de32bd5fa7
   - enabled: 1
+    path: Assets/Scenes/Level3Instructions.unity
+    guid: c6459f4dce66cb84f971877c396997f1
+  - enabled: 1
     path: Assets/Scenes/ChamberOfMysticalRelics.unity
     guid: 6bc2bd283d1326049aad3f5360fbc4db
+  - enabled: 1
+    path: Assets/Scenes/WinCutScene.unity
+    guid: a23e0d9b71523a049afc6c695541f61c
+  - enabled: 1
+    path: Assets/Scenes/WrongWandCutScene.unity
+    guid: 327144519f55ef04fa453442e572211a
+  - enabled: 1
+    path: Assets/Scenes/EndCredits.unity
+    guid: 3a906dbf5c370fc40bf22ae6b8442453
   m_configObjects: {}
   m_UseUCBPForAssetBundles: 0
