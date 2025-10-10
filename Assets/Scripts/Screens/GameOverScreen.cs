@@ -17,7 +17,7 @@ public class GameOverScreen : MonoBehaviour
 
     public void Retry()
     {
-
+        SceneManager.LoadScene(GameMemory.Instance.getScene());
     }
 
     public void MainMenu()

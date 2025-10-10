@@ -8,6 +8,7 @@ public class Door : MonoBehaviour
     public Transform player;
     public float openRange = 8f;
     public NavMeshObstacle navObstacle;
+    public bool canOpen = true;
 
     void Start()
     {

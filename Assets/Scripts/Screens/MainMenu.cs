@@ -14,8 +14,8 @@ public class MainMenu : MonoBehaviour
     public void PlayGame()
     {
         Debug.Log("PlayGame clicked!");
-        //SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex+1);
-        SceneManager.LoadScene(6);
+        SceneManager.LoadScene(2);
+        
     }
 
     public void QuitGame()
