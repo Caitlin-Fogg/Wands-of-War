@@ -14978,8 +14978,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HallwayGuardAI
   player: {fileID: 2132344851}
-  detectionRange: 12
-  attackRange: 1.5
+  detectionRange: 10
+  attackRange: 1
   patrolSpeed: 2
   chaseSpeed: 8
   attackCooldown: 1.5
@@ -26261,8 +26261,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HallwayGuardAI
   player: {fileID: 2132344851}
-  detectionRange: 12
-  attackRange: 1.5
+  detectionRange: 10
+  attackRange: 1
   patrolSpeed: 2
   chaseSpeed: 8
   attackCooldown: 1.5
@@ -30484,6 +30484,53 @@ Transform:
   m_Children: []
   m_Father: {fileID: 2062754992}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &921567996
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 921567998}
+  - component: {fileID: 921567997}
+  m_Layer: 0
+  m_Name: DemoController
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &921567997
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 921567996}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 27cdc81886d59004398671df3411a667, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SceneSkipManager
+  teleportTarget: {fileID: 921567998}
+  player: {fileID: 2132344852}
+  skipKey: 9
+--- !u!4 &921567998
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 921567996}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -253.994, y: 2.571, z: -233.889}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &924379408
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -33527,8 +33574,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HallwayGuardAI
   player: {fileID: 2132344851}
-  detectionRange: 12
-  attackRange: 1.5
+  detectionRange: 10
+  attackRange: 1
   patrolSpeed: 2
   chaseSpeed: 8
   attackCooldown: 1.5
@@ -35346,8 +35393,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HallwayGuardAI
   player: {fileID: 2132344851}
-  detectionRange: 12
-  attackRange: 1.5
+  detectionRange: 10
+  attackRange: 1
   patrolSpeed: 2
   chaseSpeed: 8
   attackCooldown: 1.5
@@ -56173,8 +56220,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HallwayGuardAI
   player: {fileID: 2132344851}
-  detectionRange: 12
-  attackRange: 1.5
+  detectionRange: 10
+  attackRange: 1
   patrolSpeed: 3
   chaseSpeed: 8
   attackCooldown: 1.5
@@ -67001,3 +67048,4 @@ SceneRoots:
   - {fileID: 1167674558}
   - {fileID: 397103845}
   - {fileID: 297184728}
+  - {fileID: 921567998}
