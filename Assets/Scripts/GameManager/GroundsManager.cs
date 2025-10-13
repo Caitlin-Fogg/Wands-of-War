@@ -20,7 +20,7 @@ public class GroundsManager : Manager
     {
         if (player == null) return;
         //loads Main Hall scene if player walks through castle gates
-        if (Vector3.Distance(castle.position, player.position) <= 25f)
+        if (Vector3.Distance(castle.position, player.position) <= 30f)
         {
             SceneManager.LoadScene(5);
         }
