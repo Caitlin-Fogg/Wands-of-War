@@ -5,7 +5,7 @@ public class SceneLoader : MonoBehaviour
 {
     void Start()
     {
-        MusicPlayer.Instance.PlayMainMenu();
+        
     }
     public void LoadGameplayScene(string sceneName)
     {

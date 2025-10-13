@@ -148,11 +148,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 62bd1a4e5e4a25f47a5aaa26006e3de1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::IntroTextTyper
-  introTextUI: {fileID: 0}
-  fullText: "The castle rises beyond the forest, its walls patrolled by vigilant
-    guards. \n\nSlip through the shadows, move with patience, and avoid drawing notice.
-    Use the cover of trees and silence your steps to reach the castle safely."
-  delay: 0.4
+  introTextUI: {fileID: 574150749}
+  fullText: "LEVEL 1: The Guarded Path \n\nLeave the safety of your village and slip
+    into the forest under cover of night. Beyond the trees, the castle towers high,
+    its torches burning against the dark sky. Guards prowl the walls and patrol the
+    roads, their eyes sharp in the darkness.\n\nStay hidden, move carefully, and
+    reach the castle unseen \u2014 one mistake, and the chase begins."
+  delay: 0.05
   continueButton: {fileID: 1035814345}
 --- !u!4 &356023423
 Transform:
@@ -226,9 +228,11 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "LEVEL 1\nThe castle rises beyond the forest, its walls patrolled by vigilant
-    guards. \n\nSlip through the shadows, move with patience, and avoid drawing notice.
-    Use the cover of trees and silence your steps to reach the castle safely."
+  m_text: "LEVEL 1: The Guarded Path \n\nLeave the safety of your village and slip
+    into the forest under cover of night. Beyond the trees, the castle towers high,
+    its torches burning against the dark sky. Guards prowl the walls and patrol the
+    roads, their eyes sharp in the darkness.\n\nStay hidden, move carefully, and
+    reach the castle unseen \u2014 one mistake, and the chase begins."
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 57fc24ad186341a4db985b855ae382ae, type: 2}
   m_sharedMaterial: {fileID: 698825613458563159, guid: 57fc24ad186341a4db985b855ae382ae, type: 2}
@@ -255,8 +259,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 30
-  m_fontSizeBase: 30
+  m_fontSize: 26
+  m_fontSizeBase: 26
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -399,50 +403,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &730988264
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 730988266}
-  - component: {fileID: 730988265}
-  m_Layer: 0
-  m_Name: SceneLoader
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &730988265
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 730988264}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3b94362044fbc5a41b3821c99500298a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SceneLoader
---- !u!4 &730988266
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 730988264}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 465.59998, y: 87.5, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1035814343
 GameObject:
   m_ObjectHideFlags: 0
@@ -526,9 +486,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 730988265}
-        m_TargetAssemblyTypeName: SceneLoader, Assembly-CSharp
-        m_MethodName: LoadGameplayScene
+      - m_Target: {fileID: 356023422}
+        m_TargetAssemblyTypeName: IntroTextTyper, Assembly-CSharp
+        m_MethodName: OnContinueClicked
         m_Mode: 5
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -1076,4 +1036,3 @@ SceneRoots:
   - {fileID: 1341310692}
   - {fileID: 1163614254}
   - {fileID: 356023423}
-  - {fileID: 730988266}
