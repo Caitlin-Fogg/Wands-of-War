@@ -165,10 +165,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::IntroTextTyper
   introTextUI: {fileID: 1127414963}
   fullText: "LEVEL 3: The Chamber of Mystical Relics\n\nThe music of the hall fades
-    as you step into the castle\u2019s dark corridors. The stone walls are cold and
-    rough. Your goal is clear: find the Chamber of Mystical Relics. The true Wand
-    of Eternal Magic lies within, hidden behind illusions and protected by powerful
-    spells.\nEscape the castle and return to your village with the wand to succeed."
+    as you step into the castle\u2019s twisting corridors. Cold stone walls close
+    in, and guards patrol every shadowed passage, eyes sharp and ever watchful. Your
+    goal is clear: find the Chamber of Mystical Relics. The true Wand of Eternal
+    Magic lies within, hidden behind illusions and protected by powerful spells.\nEscape
+    the castle and return to your village with the wand to succeed."
   delay: 0.05
 --- !u!1 &686811392
 GameObject:
@@ -529,7 +530,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 5, y: 112}
+  m_AnchoredPosition: {x: 5, y: 144}
   m_SizeDelta: {x: 700, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1127414963
@@ -553,10 +554,11 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_text: "LEVEL 3: The Chamber of Mystical Relics\n\nThe music of the hall fades
-    as you step into the castle\u2019s dark corridors. The stone walls are cold and
-    rough. Your goal is clear: find the Chamber of Mystical Relics. The true Wand
-    of Eternal Magic lies within, hidden behind illusions and protected by powerful
-    spells.\nEscape the castle and return to your village with the wand to succeed."
+    as you step into the castle\u2019s twisting corridors. Cold stone walls close
+    in, and guards patrol every shadowed passage, eyes sharp and ever watchful. Your
+    goal is clear: find the Chamber of Mystical Relics. The true Wand of Eternal
+    Magic lies within, hidden behind illusions and protected by powerful spells.\nEscape
+    the castle and return to your village with the wand to succeed."
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 57fc24ad186341a4db985b855ae382ae, type: 2}
   m_sharedMaterial: {fileID: 698825613458563159, guid: 57fc24ad186341a4db985b855ae382ae, type: 2}
