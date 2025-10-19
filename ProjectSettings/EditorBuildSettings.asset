@@ -41,5 +41,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/EndCredits.unity
     guid: 3a906dbf5c370fc40bf22ae6b8442453
+  - enabled: 1
+    path: Assets/Scenes/TutorialScreen.unity
+    guid: ba1e8b666acd1b24c8e00e202047673b
   m_configObjects: {}
   m_UseUCBPForAssetBundles: 0
