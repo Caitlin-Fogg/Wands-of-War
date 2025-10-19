@@ -15,7 +15,7 @@ public abstract class BaseGuardAI : MonoBehaviour
 
     [Header("Stats")]
     public float detectionRange = 8f;
-    public float attackRange = 2f;
+    public float attackRange = 2.5f;
     public float patrolSpeed = 2f;
     public float chaseSpeed = 7f;
     public float attackCooldown = 1.5f;
@@ -43,7 +43,7 @@ public abstract class BaseGuardAI : MonoBehaviour
             currentState = GuardState.Patrolling;
 
         //if player has wand, all guards chase player
-        if (GameMemory.Instance.getWand() && currentState==GuardState.Patrolling)
+        if (GameMemory.Instance.getWand()>0 && currentState==GuardState.Patrolling)
         {
             currentState = GuardState.Chasing;
         }
