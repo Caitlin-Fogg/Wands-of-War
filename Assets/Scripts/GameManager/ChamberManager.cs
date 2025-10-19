@@ -1,18 +1,20 @@
 using System;
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using TMPro;
 
 public class ChamberManager : Manager
 {
     public Door COMRDoor;
     public Door OutsideDoor;
     public Door DeathDoor;
-    public Door HallDoor;
     public Transform player;
     public Transform outsidePlane;
     public Transform portal;
     private bool escapeStart = false;
-    public GameObject userPrompt;
+    public TextMeshProUGUI portalHint;
+    public float hintCooldown = 1.5f;
+    private float lastHintTime = -999f;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     protected override void Start()
@@ -57,12 +59,19 @@ public class ChamberManager : Manager
             SceneManager.LoadScene(4);
         }
 
-        //loads Main Hall scene if player walks out through the Main hall door
-        //will sort out once main hall scene is complete
-
         //use portal, can only escape with the correct wand
-        if (Vector3.Distance(portal.position, player.position) <= 1f)
+        if (Vector3.Distance(portal.position, player.position) <= 2.5f)
         {
+            if (Time.time - lastHintTime >= hintCooldown)
+            {
+                portalHint.text = "Press Enter to use the portal";
+            }
+
+            if (!portalHint.gameObject.activeSelf)
+            {
+                portalHint.gameObject.SetActive(true);
+            }
+
             if (Input.GetKeyDown(KeyCode.Return))
             {
                 if (GameMemory.Instance.getEternalWand())
@@ -72,14 +81,25 @@ public class ChamberManager : Manager
                 else if (GameMemory.Instance.getWand())
                 {
                     //display incorrect wand
+                    portalHint.text = "Incorrect wand, cannot use portal";
+                    lastHintTime = Time.time;
                 }
                 else
                 {
                     //display select a wand
+                    portalHint.text = "Select a wand to use the portal";
+                    lastHintTime = Time.time;
                 }
                 
             }
             
+        }
+        else
+        {
+            if (portalHint.gameObject.activeSelf)
+            {
+                portalHint.gameObject.SetActive(false);
+            }
         }
     }
 }

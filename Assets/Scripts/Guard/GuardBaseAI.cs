@@ -15,7 +15,7 @@ public abstract class BaseGuardAI : MonoBehaviour
 
     [Header("Stats")]
     public float detectionRange = 8f;
-    public float attackRange = 2f;
+    public float attackRange = 2.5f;
     public float patrolSpeed = 2f;
     public float chaseSpeed = 7f;
     public float attackCooldown = 1.5f;
