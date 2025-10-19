@@ -43,7 +43,7 @@ public abstract class BaseGuardAI : MonoBehaviour
             currentState = GuardState.Patrolling;
 
         //if player has wand, all guards chase player
-        if (GameMemory.Instance.getWand() && currentState==GuardState.Patrolling)
+        if (GameMemory.Instance.getWand()>0 && currentState==GuardState.Patrolling)
         {
             currentState = GuardState.Chasing;
         }

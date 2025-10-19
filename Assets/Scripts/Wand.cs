@@ -3,6 +3,7 @@ using UnityEngine;
 public class Wand : MonoBehaviour
 {
     public bool eternalWand = false;
+    public int wandType;
     private bool isPickedUp = false;
     public Transform playerHand;
     public float rotationSpeed = 50f;
@@ -13,6 +14,11 @@ public class Wand : MonoBehaviour
     void Start()
     {
         startPos = transform.position;
+        //pick up wand if the scene starts with a wand
+        if (GameMemory.Instance.getWand() == this.wandType)
+        {
+            this.PickUp();
+        }
     }
 
     // Update is called once per frame
@@ -22,6 +28,10 @@ public class Wand : MonoBehaviour
         if (!isPickedUp)
         {
             transform.Rotate(Vector3.up, rotationSpeed * Time.deltaTime, Space.Self);
+        }
+        else
+        {
+            transform.RotateAround(transform.parent.position,Vector3.up, rotationSpeed * Time.deltaTime);
         }
 
         //is player is in range and presses 'E' wand is picked up
@@ -48,10 +58,10 @@ public class Wand : MonoBehaviour
 
         //moves wand to players hand
         transform.SetParent(playerHand);
-        transform.localPosition = Vector3.zero;
+        transform.localPosition = new Vector3(0.7f,0f,0f);
         //transform.Rotate
 
-        GameMemory.Instance.setWand(true);
+        GameMemory.Instance.setWand(wandType);
         GameMemory.Instance.setEternalWand(eternalWand);
         isPickedUp=true;
         current = this;
@@ -62,7 +72,7 @@ public class Wand : MonoBehaviour
         transform.SetParent(null);
         transform.position = startPos;
         isPickedUp = false;
-        GameMemory.Instance.setWand(false);
+        GameMemory.Instance.setWand(-1);
         GameMemory.Instance.setEternalWand(false);
         if (current == this)
         {

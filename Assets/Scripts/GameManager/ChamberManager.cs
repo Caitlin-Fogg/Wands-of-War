@@ -21,7 +21,7 @@ public class ChamberManager : Manager
     {
         base.Start();
         MusicPlayer.Instance.PlayHallway();
-        GameMemory.Instance.setWand(false); //ensures that player does not have wand even if they retry the level
+        GameMemory.Instance.setWand(-1); //ensures that player does not have wand even if they retry the level
     }
 
     // Update is called once per frame
@@ -36,7 +36,7 @@ public class ChamberManager : Manager
         }
 
         //chamber door stays open when player has wand, allows guards to access chamber
-        if (GameMemory.Instance.getWand())
+        if (GameMemory.Instance.getWand()>0)
         {
             if (!escapeStart)
             {
@@ -78,7 +78,7 @@ public class ChamberManager : Manager
                 {
                     SceneManager.LoadScene(9);
                 }
-                else if (GameMemory.Instance.getWand())
+                else if (GameMemory.Instance.getWand() > 0)
                 {
                     //display incorrect wand
                     portalHint.text = "Incorrect wand, cannot use portal";
