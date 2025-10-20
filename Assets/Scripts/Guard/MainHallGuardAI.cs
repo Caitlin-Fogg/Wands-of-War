@@ -33,17 +33,6 @@ public class MainHallGuardAI : BaseGuardAI
 
     }
 
-    protected override void Chase()
-    {
-        if (!agent.isOnNavMesh) return;
-
-        agent.isStopped = false;
-        agent.speed = chaseSpeed;
-        agent.SetDestination(player.position);
-
-
-    }
-
     protected override void Update()
     {
         if (player == null) return;
