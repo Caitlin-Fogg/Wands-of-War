@@ -13,6 +13,9 @@ public class GameOverScreen : MonoBehaviour
     public void Restart()
     {
         SceneManager.LoadScene(4);
+        GameMemory.Instance.setWand(-1);
+        GameMemory.Instance.setEternalWand(false);
+        GameMemory.Instance.setScene(4);
     }
 
     public void Retry()

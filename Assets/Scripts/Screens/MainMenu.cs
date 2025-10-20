@@ -9,6 +9,9 @@ public class MainMenu : MonoBehaviour
     void Start()
     {
         MusicPlayer.Instance.PlayMainMenu();
+        GameMemory.Instance.setWand(-1);
+        GameMemory.Instance.setEternalWand(false);
+        GameMemory.Instance.setScene(1);
     }
 
     public void PlayGame()

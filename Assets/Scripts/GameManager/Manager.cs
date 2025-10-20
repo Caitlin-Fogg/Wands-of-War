@@ -8,7 +8,16 @@ public abstract class Manager : MonoBehaviour
     protected virtual void Start()
     {
         BaseGuardAI.onPlayerDied += OnGameOver;
-        GameMemory.Instance.setScene(SceneManager.GetActiveScene().buildIndex);
+        //ensures grand escape always starts from hallways
+        if (GameMemory.Instance.getScene() == 8)
+        {
+            GameMemory.Instance.setScene(8);
+        }
+        else
+        {
+            GameMemory.Instance.setScene(SceneManager.GetActiveScene().buildIndex);
+        }
+        
     }
 
     // Update is called once per frame

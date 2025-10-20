@@ -6,7 +6,9 @@ public class Wand : MonoBehaviour
     public int wandType;
     private bool isPickedUp = false;
     public Transform playerHand;
-    public float rotationSpeed = 50f;
+    private float rotationSpeed = 50f;
+    private float floatAmplititude = 0.1f;
+    private float floatSpeed = 1f;
     private Vector3 startPos;
 
     private static Wand current;
@@ -27,10 +29,16 @@ public class Wand : MonoBehaviour
         //rotate when not picked up.
         if (!isPickedUp)
         {
+            //rotate
             transform.Rotate(Vector3.up, rotationSpeed * Time.deltaTime, Space.Self);
+
+            //float up and down
+            float targetPos = startPos.y + Mathf.Sin(Time.time * floatSpeed) * floatAmplititude;
+            transform.position = new Vector3(transform.position.x, targetPos, transform.position.z);
         }
         else
         {
+            //rotate around players head
             transform.RotateAround(transform.parent.position,Vector3.up, rotationSpeed * Time.deltaTime);
         }
 
