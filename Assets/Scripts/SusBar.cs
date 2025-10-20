@@ -60,7 +60,6 @@ public class SusBar : MonoBehaviour
         Debug.Log("The method for update ran");
         if (currentSus >= maxSus)
         {
-            // NASEEHA HANDLE GAME LOGIC TO END GAME HERE
             Debug.Log("Current sus = "+currentSus+" And the maxSus = "+maxSus);
         }
         else

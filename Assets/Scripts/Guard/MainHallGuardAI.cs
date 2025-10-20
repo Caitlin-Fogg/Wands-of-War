@@ -40,7 +40,6 @@ public class MainHallGuardAI : BaseGuardAI
         agent.isStopped = false;
         agent.speed = chaseSpeed;
         agent.SetDestination(player.position);
-        //MusicPlayer.Instance.PlayGuardTrigger();
 
 
     }

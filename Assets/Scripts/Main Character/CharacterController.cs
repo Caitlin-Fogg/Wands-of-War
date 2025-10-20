@@ -12,6 +12,7 @@ public struct PlayerInputs
 
 public class CharacterController : MonoBehaviour, ICharacterController
 {
+    public bool canRun = true;
 
     [SerializeField]
     private KinematicCharacterMotor _motor;
@@ -100,7 +101,16 @@ public class CharacterController : MonoBehaviour, ICharacterController
             Vector3 reorientedInput = Vector3.Cross(effectiveGroundNormal, inputRight).normalized * _moveInputVector.magnitude;
 
             // Walk vs Run
-            float currentSpeed = _runPressed ? runSpeed : walkSpeed;
+            float currentSpeed;
+            if (_runPressed && canRun)
+            {
+                currentSpeed = runSpeed;
+
+            }
+            else
+            {
+                currentSpeed = walkSpeed;
+            }
 
             Vector3 targetMovementVelocity = reorientedInput * currentSpeed;
 
@@ -170,5 +180,10 @@ public class CharacterController : MonoBehaviour, ICharacterController
     public void OnDiscreteCollisionDetected(Collider hitCollider)
     {
         // optional
+    }
+
+    public bool IsPlayerRunning()
+    {
+        return _runPressed;
     }
 }
