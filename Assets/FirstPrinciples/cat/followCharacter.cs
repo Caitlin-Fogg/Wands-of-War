@@ -7,7 +7,7 @@ public class CatFollower : MonoBehaviour
     public Transform target;
 
     [Header("Movement Settings")]
-    public float moveSpeed = 2f;        // How fast the cat moves
+    public float moveSpeed = 10f;        // How fast the cat moves
     public float rotationSpeed = 5f;    // How fast it turns toward the target
     public float followDistance = 1.5f; // Distance to keep from the target
 
@@ -28,7 +28,7 @@ public class CatFollower : MonoBehaviour
 
         // Vector from cat to player
         Vector3 direction = target.position - transform.position;
-        direction.y = 0; // Keep horizontal movement only
+        //direction.y = 0; // Keep horizontal movement only
         float distance = direction.magnitude;
 
         // Only move if we're farther than followDistance

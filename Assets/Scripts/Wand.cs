@@ -6,9 +6,9 @@ public class Wand : MonoBehaviour
     public int wandType;
     private bool isPickedUp = false;
     public Transform playerHand;
-    public float rotationSpeed = 50f;
-    public float floatAmplititude = 0.2f;
-    public float floatSpeed = 1f;
+    private float rotationSpeed = 50f;
+    private float floatAmplititude = 0.1f;
+    private float floatSpeed = 1f;
     private Vector3 startPos;
 
     private static Wand current;

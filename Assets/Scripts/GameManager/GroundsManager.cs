@@ -2,6 +2,7 @@ using System;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using KinematicCharacterController;
+using TMPro;
 
 public class GroundsManager : Manager
 {
@@ -9,6 +10,7 @@ public class GroundsManager : Manager
     public Transform castle;
     public Door villageDoor;
     public Transform startTarget;
+    public TextMeshProUGUI castleHint;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     protected override void Start()
@@ -20,6 +22,7 @@ public class GroundsManager : Manager
         }
         base.Start();
         MusicPlayer.Instance.PlayForest();
+        castleHint.gameObject.SetActive(false);
     }
 
     private void newStartPos()
@@ -43,10 +46,20 @@ public class GroundsManager : Manager
     protected override void Update()
     {
         if (player == null) return;
-        //loads Main Hall scene if player walks through castle gates
+        
+        //player cannot re-enter castle
+        castleHint.gameObject.SetActive(false);
         if (Vector3.Distance(castle.position, player.position) <= 30f)
         {
-            SceneManager.LoadScene(5);
+            if (GameMemory.Instance.getScene() == 8)
+            {
+                castleHint.gameObject.SetActive(true);
+            }
+            else
+            {
+                //loads Main Hall scene if player walks through castle gates
+                SceneManager.LoadScene(5);
+            }
         }
 
         //load an end scene if player return to village with a wand
