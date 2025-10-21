@@ -801,9 +801,6 @@ MonoBehaviour:
   eternalWand: 0
   wandType: 3
   playerHand: {fileID: 828316251}
-  rotationSpeed: 50
-  floatAmplititude: 0.2
-  floatSpeed: 1
 --- !u!4 &70023355 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4472924558029580, guid: 0af388c5f7d3fe8418aecd4b47e51d62, type: 3}
@@ -980,9 +977,6 @@ MonoBehaviour:
   eternalWand: 0
   wandType: 1
   playerHand: {fileID: 828316251}
-  rotationSpeed: 50
-  floatAmplititude: 0.2
-  floatSpeed: 1
 --- !u!1001 &86623564
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2243,9 +2237,6 @@ MonoBehaviour:
   eternalWand: 0
   wandType: 5
   playerHand: {fileID: 828316251}
-  rotationSpeed: 50
-  floatAmplititude: 0.2
-  floatSpeed: 1
 --- !u!1001 &198300367
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -13123,9 +13114,6 @@ MonoBehaviour:
   eternalWand: 1
   wandType: 9
   playerHand: {fileID: 828316251}
-  rotationSpeed: 50
-  floatAmplititude: 0.2
-  floatSpeed: 1
 --- !u!1001 &1155203824
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -13823,9 +13811,6 @@ MonoBehaviour:
   eternalWand: 0
   wandType: 4
   playerHand: {fileID: 828316251}
-  rotationSpeed: 50
-  floatAmplititude: 0.2
-  floatSpeed: 1
 --- !u!1001 &1182446199
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -14317,9 +14302,6 @@ MonoBehaviour:
   eternalWand: 0
   wandType: 7
   playerHand: {fileID: 828316251}
-  rotationSpeed: 50
-  floatAmplititude: 0.2
-  floatSpeed: 1
 --- !u!1 &1204171890
 GameObject:
   m_ObjectHideFlags: 0
@@ -16973,7 +16955,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
-  m_AnchoredPosition: {x: 0, y: -18}
+  m_AnchoredPosition: {x: 0, y: -10}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 1}
 --- !u!114 &1406747849
@@ -17175,9 +17157,6 @@ MonoBehaviour:
   eternalWand: 0
   wandType: 6
   playerHand: {fileID: 828316251}
-  rotationSpeed: 50
-  floatAmplititude: 0.2
-  floatSpeed: 1
 --- !u!1001 &1413374150
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -21225,9 +21204,6 @@ MonoBehaviour:
   eternalWand: 0
   wandType: 2
   playerHand: {fileID: 828316251}
-  rotationSpeed: 50
-  floatAmplititude: 0.2
-  floatSpeed: 1
 --- !u!1 &1843235690
 GameObject:
   m_ObjectHideFlags: 0
@@ -23381,9 +23357,6 @@ MonoBehaviour:
   eternalWand: 0
   wandType: 8
   playerHand: {fileID: 828316251}
-  rotationSpeed: 50
-  floatAmplititude: 0.2
-  floatSpeed: 1
 --- !u!4 &2009803567 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4472924558029580, guid: 0af388c5f7d3fe8418aecd4b47e51d62, type: 3}
